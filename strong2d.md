@@ -24,6 +24,8 @@ The rebids will show the shape of the hand.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2660;   ( void ask, 3+ winners )<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 level bids show 0 winners unless contract played in responders suit ( ex. J10xxxx )<br>
 
+A winner is an Ace or a King (A singleton with 3 trump or a doubleton with 4 trump could also be considered a winner, but the trump suit is not known at this time)<br>
+
 After the 2&#x2665; response showing 1+ winner or 0 winners and balanced:
 
 2&#x2666; -  2&#x2665;<br>
