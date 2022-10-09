@@ -6,5 +6,7 @@ These are some agreements we started using after working with Jonathon Slaney pr
 [[Puppet Stayman++|puppet]]<br>
 [[Staying out of bad 3NTs|bad3nt]]<br>
 [[Forcing Pass|forcingpass]]<br>
+[[No Trump Openings|notrumps]]<br>
+[[Major Suit Openings|mojorsuit]]<br>
 [[Minor Suit Openings|minorsuit]]<br>
 [[Losing Trick Count Bidding Overview|losingtc]]<br>
