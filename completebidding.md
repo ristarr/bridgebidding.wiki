@@ -551,7 +551,7 @@ If the opponents bid two suits, then there are 2 cue bids available.
 1&#x2663; - 1&#x2665; - 1&#x2660; - 2&#x2660;  shows 4 winners.
 
 
-#### Jump Cue Bids 
+### Jump Cue Bids 
 ##### A jump cue bid in the lower suit shows a mixed Bergen raise. 
 This shows 4 trumps and only 2 winners.  This bid will take away the opponents chance to show a support double and follows the Bergen strategy of safe at the 3 level with 9 trumps.
 
