@@ -22,7 +22,6 @@ The rebids will show the shape of the hand.
 2&#x2666;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2665;  ( waiting, 1+ winner or balanced with 0 winners )<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2660;   ( void ask, 3+ winners )<br>
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 level bids show 0 winners unless contract played in responders suit ( ex. J10xxxx )<br>
 
 After the 2&#x2665; response showing 1+ winner or 0 winners and balanced:
