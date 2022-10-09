@@ -30,7 +30,7 @@ A Queen ask is looking for Qxx or Qxxx in a suit.  This is not a help suit ask p
 1&#x2665; - P - 2&#x2665; - P  <br>
 1&#x2665; shows 7 losers and 5 hearts.  The simple raise shows 2 winners and heart support.  Opener will pass with 7 losers and look for 3rd winner with 6 loser hand.  With 5 losers, opener will bid 4 of the major ( 5 losers - 2 winners = 3 losers )
 
-#####Help Suit Asks:
+##### Help Suit Asks:
 If opener has 6 losers, he will ask for a potential 3rd winner.  These are specific queen asks, looking for a Qxx or Qxxx.  This asking bid is the next ranking bid.  In this example, 2&#x2660; is asking partner to bid the suit he has help in.  This help is specifically a suit with Qxx(x).  Responders A and K's  have already been bid ( winners ).
 
 1&#x2665;  - P -  2&#x2665; ( 2 winners ) - P<br>
@@ -50,7 +50,7 @@ Responder can bid
 3&#x2660; if no more help.
 
 
-#####Short Suit Bids ( Alertable ):
+##### Short Suit Bids ( Alertable ):
 Since the next ranking bid is a general help suit ask, all the rest of the higher bids are showing a short suit by opener:
 
 1&#x2665;  - P - 2&#x2665; - P<br>
@@ -61,7 +61,7 @@ Since the next ranking bid is a general help suit ask, all the rest of the highe
 
 
 
-####Limit Raises:
+#### Limit Raises:
 
 A limit raise shows 3 winners.  The same type of help suit bids are applicable.  The theory is that asking bids after a limit raise are FORCING to game and therefore are slam investigations.
 
@@ -85,7 +85,7 @@ After the 3&#x2665;:
         4&#x2660; shows no Qxx
 
 
-#####*SPECIAL AUCTION in this sequence*
+##### *SPECIAL AUCTION in this sequence*
   1&#x2660;  - 3&#x2666;
   
   3&#x2665;  - 3NT
@@ -96,7 +96,7 @@ After the 3&#x2665;:
 
 
 
-####Splinter Raises:
+#### Splinter Raises:
 
 A splinter raise shows EXACTLY 4 winners ( 3 A's or K's and a singleton ).  Opener can bid the next ranking suit as a Queen ( Qxx(x) ) ask.  Opener should have 5 loser hand.  This is a Slam investigation.  Looking for a grand and making sure not off 2 quick tricks ( AK of a suit ).  Responder is promising exactly 4 winners.
 
@@ -107,7 +107,7 @@ A splinter raise shows EXACTLY 4 winners ( 3 A's or K's and a singleton ).  Open
 3NT ( queen ask )
 
 
-####4 winner raises without a singleton:
+#### 4 winner raises without a singleton:
 
 Use the Bergen limit raise ( 3&#x2666; ).  After opener defines his hand, you will be able to bid again.
 
@@ -121,7 +121,7 @@ Use the Bergen limit raise ( 3&#x2666; ).  After opener defines his hand, you wi
 3&#x2665; - 6&#x2660;    Opener shows a 5 loser hand by bidding the help suit ask after a limit raise.  By bidding 6&#x2660;, responder shows 4 winners.  Actually, the best way is to use 4NT as Keycard ask in spades to make sure.
 
 
-####Jacoby 2NT:
+#### Jacoby 2NT:
 
 Use Jacoby 2NT with 5 winners.  
 
@@ -172,11 +172,11 @@ To bid over an invitational bid by Opener (who is showing a 6 loser hand ), you 
 
 
 
-###Overcalls
+### Overcalls
 
 Overcalls are assumed to be 8 loser hands.  The same bidding styles are used as for openings.  
 
-#####A simple limit raise or better cue bid shows 3 winners.
+##### A simple limit raise or better cue bid shows 3 winners.
 1&#x2663; - 1&#x2660; - P - 2&#x2663;
 
 Each raise by advancer shows another winner:
@@ -189,20 +189,20 @@ P  - 2&#x2660; - P - 3&#x2660;
 
 If the opponents bid two suits, then there are 2 cue bids available.  
 
-#####The lower cue bid is a 3 winner limit raise.  
+##### The lower cue bid is a 3 winner limit raise.  
 1&#x2663; - 1&#x2665; - 1&#x2660; - 2&#x2663;  shows 3 winners.
 
-#####The higher cue bid shows a 4 winner limit raise.
+##### The higher cue bid shows a 4 winner limit raise.
 1&#x2663; - 1&#x2665; - 1&#x2660; - 2&#x2660;  shows 4 winners.
 
 
-####Jump Cue Bids 
-#####A jump cue bid in the lower suit shows a mixed Bergen raise. 
+#### Jump Cue Bids 
+##### A jump cue bid in the lower suit shows a mixed Bergen raise. 
 This shows 4 trumps and only 2 winners.  This bid will take away the opponents chance to show a support double and follows the Bergen strategy of safe at the 3 level with 9 trumps.
 
 1&#x2663; - 1&#x2665; - 1&#x2660; - 3&#x2663;  shows a 2 winner Bergen raise.
 
-#####A jump cue bid in the higher suit shows 5 winners.
+##### A jump cue bid in the higher suit shows 5 winners.
 
 1&#x2663; - 1&#x2665; - 1&#x2660; - 3&#x2660;  shows 5 winners.  Since we have only 3 losers we are committed to game.
 
@@ -213,14 +213,14 @@ After all these bids, the next ranking suit is a Queen ask.  These work the same
 ___
 
 
-#Minor suit openings
+# Minor suit openings
 A minor suit opening shows 11 - 19 pts, no 5 card major and at least 3 of the minor.  ( The one exception is with 5c and 5 spades where the bidding will go club, spade, spade.  )
 
 The only time a 1&#x2666; opening shows 3 cards is 4=4=3=2.   All other 1&#x2666; openings show 4 cards.  If the holding is 4-1-4=4 ( 4 clubs, 4 diamonds and 4 of one major ), the opening should be 1&#x2666; and the rebid should be the other major or clubs as able.
 
 1&#x2663; - 1&#x2666; tends to deny a 4 card major, unless responder is able to make two bids from their hand.
 
-####Negative doubles
+#### Negative doubles
 
 A negative double will show either a hand with 4 of the other major, or a hand with 5 of the other major and too weak to respond at the appropriate level.
 
@@ -249,7 +249,7 @@ ___
 
 
 
-#Puppet Stayman++
+# Puppet Stayman++
 
 NTormal Puppet Stayman is used to find out if a 2NT opener has a 5 card major.
 
@@ -268,7 +268,7 @@ After a 3&#x2666; response,
 
 In order to find 5/4 major suit fits, we have added the following agreements:
 
-####To show 5 spades and 4 hearts
+#### To show 5 spades and 4 hearts
 2NT - 3&#x2660; ( 5 &#x2660; and 4&#x2665; )
 and the responses
 
@@ -291,7 +291,7 @@ for example
 5&#x2663; was exclusion blackwood with a void in clubs
 
 
-####To show 5 hearts and 4 spades
+#### To show 5 hearts and 4 spades
 
 You transfer to hearts and bid 3 spades.  This is sorta like Smolen over 2NT.
 
@@ -303,7 +303,7 @@ All of the normal slam conventions are still available.
 over 3NT, 4 Clubs is regular gerber
 over 4&#x2665; or 4&#x2660;, 1430 is used ( or exclusion if responder has a void )
 
-####Any Problems???
+#### Any Problems???
 So what are you giving up using these bids?
 You can not use 2NT-3&#x2660; as a minor suit drop transfer.  But with a long minor suit make a guess and bid 3NT.
 
@@ -313,8 +313,8 @@ What about finding minor suit slams after a 2NT opener?
 ___
 
 
-#Houston, we have a Problem
-####*or, how to stay out of 3 NT with 5 quick losers*
+# Houston, we have a Problem
+#### *or, how to stay out of 3 NT with 5 quick losers*
 
 Finding the thin games is one way to get a swing in a team game.  Another way is stay out of the game which does NOT make.  
 
@@ -346,7 +346,7 @@ Responses to the 3&#x2665; problem bid  include:
 4&#x2663;   =   I like clubs but don't have a super accept hand.
 4&#x2666;   =  I have 4 diamonds.
 
-#####*"Bid what you have"*
+##### *"Bid what you have"*
 
 The key to responding to the problem bid is to bid your shape.  This will let partner gauge the potentials of the hand better.
 
@@ -366,7 +366,7 @@ KQxx
 Simple.  Bidding 3NT will show problems in both major suits, but 10+ points and 9+ cards in the minors.
 
 
-####Using problem bids to find minor suit slams
+#### Using problem bids to find minor suit slams
 In the previous hands, problem bids were used to stay out of 3NT games that will not make.  What if responder has a big hand with a that is just short of the slam zone ( 14+ pts )?   Here we can use the problem bids to show a potential problem, but we can make an extra bid to show the extra values.  This can be useful after a super-accept to find a thin slam.
 
 A
@@ -391,7 +391,7 @@ Using keycard gerber in the minors after a super accept:
 
 
 
-####Problem bids and major suits
+#### Problem bids and major suits
 After major suit investigations over a 1NT opener ( Stayman or Jacoby ), there could be a problem suit that will prevent 3NT from making.  Problem bids can be used here also.  The difference is not to show a problem suit, but to show a 2nd suit and by inference a flaw in your hand making it unsuitable for No Trump.  
 
 The key is that the new suit bid is forcing to game and shows a distributional hand ( at least 5-4 ) with a problem suit.  This can be used over either Stayman or Jacoby.   Once again, the theme is to "bid what you got".  Show your shape by bidding length not shortness.  Use the information that partner is giving with the bids they make ( or bids the DON'T make ) to visualize their shape and points.
@@ -452,9 +452,9 @@ Now opener's shape has been shown completely ( 6=3=4=0 ) and so has responder's 
 ___
 
 
-#Strong Openings
+# Strong Openings
 
-###4 Loser ( or better ) hands
+### 4 Loser ( or better ) hands
 
 There are 2 strong opening bids available 2&#x2663; and 2&#x2666;.  
 
@@ -464,11 +464,11 @@ There are 2 strong opening bids available 2&#x2663; and 2&#x2666;.
 
 The 2&#x2666; bid is new.
 
-###Strong 2D:
+### Strong 2D:
 2&#x2666; shows 11+ HCP; 4 losers; 1 or 2 suited and limited defensive strength.<br>
   The rebids will show the shape of the hand.
 
-####Responses to 2D bid:
+#### Responses to 2D bid:
 
 2&#x2666;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2665;  ( waiting, 1+ winner or balanced with 0 winners )<br>
@@ -484,7 +484,7 @@ After the 2&#x2665; response showing 1+ winner or 0 winners and balanced:
 3 level bids show a single suited ( 6+ ) hand.
 
 
-####2 suited responses:
+#### 2 suited responses:
 
 After the opener shows a 2 suited hand the next ranking bid ask opener for their long suit:
 
@@ -498,7 +498,7 @@ After the long suit is shown, the next ranking bid will ask for 2nd suit
 2&#x2660; - 2NT<br>
 3&#x2663; - 3&#x2666;  ( what is your 2nd suit? )
 
-####Void Ask response to 2D:
+#### Void Ask response to 2D:
 The void ask response shows 3 winners and slam interest.  Slam is not guaranteed due to the unbalanced nature of the openers hand.  Opener  will bid void suit at the 3 level.  2NT shows no void.  
 
 2&#x2666; - 2&#x2660; <br>
@@ -533,24 +533,12 @@ Here,<br>
 
 
 
-
-
-
-
-
-
-
-
-
-
 ___
 
 
 
- 
 
-
-#Forcing Pass
+# Forcing Pass
 
 Once an auction is game forcing or we have freely bid a game, a pass over interference is forcing.  The opponents may not play an undoubled contract.  Both pass and double show specific information.
 
