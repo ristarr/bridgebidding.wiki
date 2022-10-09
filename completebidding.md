@@ -18,7 +18,7 @@ There are 2 strong opening bids available 2&#x2663; and 2&#x2666;.
 
 The 2&#x2666; bid is new.
 
-### Strong 2D:
+## Strong 2D:
 2&#x2666; shows 11+ HCP; 4 losers; 1 or 2 suited and limited defensive strength.<br>
   The rebids will show the shape of the hand.
 
