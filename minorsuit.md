@@ -29,7 +29,7 @@ shows only 4 cards in bid suit
 
 Negative Doubles are played through 3&#x2660;.
 
-#####Other minor suit conventions
+##### Other minor suit conventions
 Inverted minor raises<br>
 New Minor Forcing / 1NT response<br>
 Will bypass diamonds to show 4 card major<br>
