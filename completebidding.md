@@ -12,17 +12,20 @@ ___
 
 There are 2 strong opening bids available 2&#x2663; and 2&#x2666;.  
 
-2&#x2663; shows a semi-balanced 4 loser hand.  
-
+2&#x2663; shows a semi-balanced 4 loser hand. This is the traditional strong bid.<br>
 2&#x2666; shows a unbalanced 4 loser hand with limited defensive strength.  This can either be a single suited or 2 suited hand.
 
-The 2&#x2666; bid is new.
 
-## Strong 2D:
-2&#x2666; shows 11+ HCP; 4 losers; 1 or 2 suited and limited defensive strength.<br>
-  The rebids will show the shape of the hand.
 
-#### Responses to 2D bid:
+## Strong 2&#x2666;
+2&#x2666; shows <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11+ HCP<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4 losers<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 or 2 suited<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;limited defensive strength<br>
+The rebids will show the shape of the hand.
+
+#### Responses to 2&#x2666;
 
 2&#x2666;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2665;  ( waiting, 1+ winner or balanced with 0 winners )<br>
@@ -37,7 +40,7 @@ After the 2&#x2665; response showing 1+ winner or 0 winners and balanced:
 3 level bids show a single suited ( 6+ ) hand.
 
 
-#### 2 suited responses:
+#### 2 suited responses
 
 After the opener shows a 2 suited hand the next ranking bid ask opener for their long suit:
 
@@ -51,7 +54,7 @@ After the long suit is shown, the next ranking bid will ask for 2nd suit
 2&#x2660; - 2NT<br>
 3&#x2663; - 3&#x2666;  ( what is your 2nd suit? )
 
-#### Void Ask response to 2D:
+#### Void Ask response to 2&#x2666;
 The void ask response shows 3 winners and slam interest.  Slam is not guaranteed due to the unbalanced nature of the openers hand.  Opener  will bid void suit at the 3 level.  2NT shows no void.  
 
 2&#x2666; - 2&#x2660; <br>
@@ -397,12 +400,12 @@ If a question is asked ( ie. help suit ) and you do not have the specific suit i
 A Queen ask is looking for Qxx or Qxxx in a suit.  This is not a help suit ask per se, it is specifically a Queen ask.  The A's, K's and short  suits have already been counted in the number of known winners with the first response.
 
 ### 1 of a Major opening
-#### Simple Raises:
+#### Simple Raises
 
 1&#x2665; - P - 2&#x2665; - P  <br>
 1&#x2665; shows 7 losers and 5 hearts.  The simple raise shows 2 winners and heart support.  Opener will pass with 7 losers and look for 3rd winner with 6 loser hand.  With 5 losers, opener will bid 4 of the major ( 5 losers - 2 winners = 3 losers )
 
-##### Help Suit Asks:
+##### Help Suit Asks
 If opener has 6 losers, he will ask for a potential 3rd winner.  These are specific queen asks, looking for a Qxx or Qxxx.  This asking bid is the next ranking bid.  In this example, 2&#x2660; is asking partner to bid the suit he has help in.  This help is specifically a suit with Qxx(x).  Responders A and K's  have already been bid ( winners ).
 
 1&#x2665;  - P -  2&#x2665; ( 2 winners ) - P<br>
@@ -422,7 +425,7 @@ Responder can bid
 3&#x2660; if no more help.
 
 
-##### Short Suit Bids ( Alertable ):
+##### Short Suit Bids ( Alertable )
 Since the next ranking bid is a general help suit ask, all the rest of the higher bids are showing a short suit by opener:
 
 1&#x2665;  - P - 2&#x2665; - P<br>
@@ -433,7 +436,7 @@ Since the next ranking bid is a general help suit ask, all the rest of the highe
 
 
 
-#### Limit Raises:
+#### Limit Raises
 
 A limit raise shows 3 winners.  The same type of help suit bids are applicable.  The theory is that asking bids after a limit raise are FORCING to game and therefore are slam investigations.
 
@@ -468,7 +471,7 @@ After the 3&#x2665;:
 
 
 
-#### Splinter Raises:
+#### Splinter Raises
 
 A splinter raise shows EXACTLY 4 winners ( 3 A's or K's and a singleton ).  Opener can bid the next ranking suit as a Queen ( Qxx(x) ) ask.  Opener should have 5 loser hand.  This is a Slam investigation.  Looking for a grand and making sure not off 2 quick tricks ( AK of a suit ).  Responder is promising exactly 4 winners.
 
@@ -479,7 +482,7 @@ A splinter raise shows EXACTLY 4 winners ( 3 A's or K's and a singleton ).  Open
 3NT ( queen ask )
 
 
-#### 4 winner raises without a singleton:
+#### 4 winner raises without a singleton
 
 Use the Bergen limit raise ( 3&#x2666; ).  After opener defines his hand, you will be able to bid again.
 
@@ -493,7 +496,7 @@ Use the Bergen limit raise ( 3&#x2666; ).  After opener defines his hand, you wi
 3&#x2665; - 6&#x2660;    Opener shows a 5 loser hand by bidding the help suit ask after a limit raise.  By bidding 6&#x2660;, responder shows 4 winners.  Actually, the best way is to use 4NT as Keycard ask in spades to make sure.
 
 
-#### Jacoby 2NT:
+#### Jacoby 2NT
 
 Use Jacoby 2NT with 5 winners.  
 
@@ -506,7 +509,7 @@ With a 6 loser hand, bid 3NT or a singleton ( or 2nd 5-card suit at the 4 level.
 
 
 
-### Opening 1 of a minor:
+### Opening 1 of a minor
 Minor suit openings work similar to the major suit openings after a major suit fit is found:
 
 1&#x2663; - P - 1&#x2660; - P
@@ -548,7 +551,7 @@ To bid over an invitational bid by Opener (who is showing a 6 loser hand ), you 
 
 Overcalls are assumed to be 8 loser hands.  The same bidding styles are used as for openings.  
 
-##### A simple limit raise or better cue bid shows 3 winners.
+##### A simple limit raise or better cue bid shows 3 winners
 1&#x2663; - 1&#x2660; - P - 2&#x2663;
 
 Each raise by advancer shows another winner:
@@ -561,20 +564,20 @@ P  - 2&#x2660; - P - 3&#x2660;
 
 If the opponents bid two suits, then there are 2 cue bids available.  
 
-##### The lower cue bid is a 3 winner limit raise.  
+##### The lower cue bid is a 3 winner limit raise 
 1&#x2663; - 1&#x2665; - 1&#x2660; - 2&#x2663;  shows 3 winners.
 
-##### The higher cue bid shows a 4 winner limit raise.
+##### The higher cue bid shows a 4 winner limit raise
 1&#x2663; - 1&#x2665; - 1&#x2660; - 2&#x2660;  shows 4 winners.
 
 
 ### Jump Cue Bids 
-##### A jump cue bid in the lower suit shows a mixed Bergen raise. 
+##### A jump cue bid in the lower suit shows a mixed Bergen raise 
 This shows 4 trumps and only 2 winners.  This bid will take away the opponents chance to show a support double and follows the Bergen strategy of safe at the 3 level with 9 trumps.
 
 1&#x2663; - 1&#x2665; - 1&#x2660; - 3&#x2663;  shows a 2 winner Bergen raise.
 
-##### A jump cue bid in the higher suit shows 5 winners.
+##### A jump cue bid in the higher suit shows 5 winners
 
 1&#x2663; - 1&#x2665; - 1&#x2660; - 3&#x2660;  shows 5 winners.  Since we have only 3 losers we are committed to game.
 
