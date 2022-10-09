@@ -27,14 +27,13 @@ The 2&#x2666; bid is new.
 2&#x2666;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2665;  ( waiting, 1+ winner or balanced with 0 winners )<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2660;   ( void ask, 3+ winners )<br>
-          3 level bids show 0 winners unless contract played in responders suit ( ex. J10xxxx )<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 level bids show 0 winners unless contract played in responders suit ( ex. J10xxxx )<br>
 
 After the 2&#x2665; response showing 1+ winner or 0 winners and balanced:
 
 2&#x2666; -  2&#x2665;<br>
-
-2&#x2660;  shows 2 suited and 2nd suit is 4 cards long ( 6-4, 7-4, 8-4 or 9-4 )  1st suit must be at least 6 cards long.
-2NT shows 2 suited and 2nd suit is 5+ cards long ( 5-5, 6-5, 7-5, 6-6 or 7-6 )
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2660;  shows 2 suited and 2nd suit is 4 cards long ( 6-4, 7-4, 8-4 or 9-4 )  1st suit must be at least 6 cards long.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2NT shows 2 suited and 2nd suit is 5+ cards long ( 5-5, 6-5, 7-5, 6-6 or 7-6 )
 3 level bids show a single suited ( 6+ ) hand.
 
 
@@ -94,29 +93,39 @@ A minor suit opening shows 11 - 19 pts, no 5 card major and at least 3 of the mi
 
 The only time a 1&#x2666; opening shows 3 cards is 4=4=3=2.   All other 1&#x2666; openings show 4 cards.  If the holding is 4-1-4=4 ( 4 clubs, 4 diamonds and 4 of one major ), the opening should be 1&#x2666; and the rebid should be the other major or clubs as able.
 
-1&#x2663; - 1&#x2666; tends to deny a 4 card major, unless responder is able to make two bids from their hand.
+1&#x2663; - 1&#x2666;<br> tends to deny a 4 card major, unless responder is able to make two bids from their hand.
 
 #### Negative doubles
 
 A negative double will show either a hand with 4 of the other major, or a hand with 5 of the other major and too weak to respond at the appropriate level.
 
-1&#x2663; - 1&#x2660; -x      shows 4&#x2665; or 5&#x2665; and less than 10 pts 
-1&#x2663; - 1&#x2660; - 2&#x2665;  shows 5&#x2665; and more than 10 pts
+1&#x2663; - 1&#x2660; - x   <br> 
+shows 4&#x2665; or 5&#x2665; and less than 10 pts 
 
-1&#x2663; - 1&#x2665; - x   shows 4 spades, the 1 level is still available
-1&#x2663; - 1&#x2665; - 1&#x2660; shows 5 spades
+1&#x2663; - 1&#x2660; - 2&#x2665; <br>
+ shows 5&#x2665; and more than 10 pts
 
-1&#x2663; - 1&#x2666; - x        shows 4 cards in BOTH majors 
-1&#x2663; - 1&#x2666; - 1&#x2665;/&#x2660;  shows only 4 cards in bid suit
+1&#x2663; - 1&#x2665; - x  <br> 
+shows 4 spades, the 1 level is still available<br>
+
+1&#x2663; - 1&#x2665; - 1&#x2660; <BR>
+shows 5 spades
+
+1&#x2663; - 1&#x2666; - x    <br>
+shows 4 cards in BOTH majors 
+
+1&#x2663; - 1&#x2666; - 1&#x2665;/&#x2660; <br>
+shows only 4 cards in bid suit
 
 Negative Doubles are played through 3&#x2660;.
 
-
-Inverted minor raises
-New Minor Forcing / 1NT response
-Will bypass diamonds to show 4 card major
-1&#x2663; - 2&#x2663;
-4&#x2663; = 1430 for clubs ( Minorwood ).
+#####Other minor suit conventions
+Inverted minor raises<br>
+New Minor Forcing / 1NT response<br>
+Will bypass diamonds to show 4 card major<br>
+Minorwood<br>
+1&#x2663; - 2&#x2663;<br>
+4&#x2663; = 1430 for clubs
 
 
 
