@@ -1,5 +1,5 @@
 
-# Houston, we have a Problem
+## Houston, we have a Problem
 #### *or, how to stay out of 3 NT with 5 quick losers*
 
 Finding the thin games is one way to get a swing in a team game.  Another way is stay out of the game which does **NOT** make.  
