@@ -41,10 +41,10 @@ for example<br>
 4&#x2663;  -  4&#x2666;<br>
 4&#x2665;  -  5&#x2663;<br>
 
-4&#x2663; was a super accept for hearts as trump<br>
-4&#x2666; was a retransfer<br>
-4&#x2665; was setting the trump suit<br>
-5&#x2663; was exclusion blackwood with a void in clubs<br>
+4&#x2663; = a super accept for hearts as trump<br>
+4&#x2666; = a retransfer<br>
+4&#x2665; = setting the trump suit<br>
+5&#x2663; = exclusion blackwood with a void in clubs<br>
 
 
 #### To show 5 hearts and 4 spades
@@ -64,4 +64,5 @@ So what are you giving up using these bids?
 You can not use 2NT-3&#x2660; as a minor suit drop transfer.  But with a long minor suit make a guess and bid 3NT.
 
 What about finding minor suit slams after a 2NT opener?
+
 
