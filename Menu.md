@@ -1,3 +1,3 @@
 List of bridge bidding subjects
 
-Long version 
+[[Long version|completebidding]]
