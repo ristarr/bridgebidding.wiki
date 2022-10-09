@@ -28,7 +28,8 @@ After the 2&#x2665; response showing 1+ winner or 0 winners and balanced:
 
 2&#x2666; -  2&#x2665;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&#x2660;  shows 2 suited and 2nd suit is 4 cards long ( 6-4, 7-4, 8-4 or 9-4 )  1st suit must be at least 6 cards long.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2NT shows 2 suited and 2nd suit is 5+ cards long ( 5-5, 6-5, 7-5, 6-6 or 7-6 )
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2NT shows 2 suited and 2nd suit is 5+ cards long ( 5-5, 6-5, 7-5, 6-6 or 7-6 )<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 3 level bids show a single suited ( 6+ ) hand.
 
 
