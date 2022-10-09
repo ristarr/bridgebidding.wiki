@@ -127,57 +127,64 @@ ___
 
 # Puppet Stayman++
 
-NTormal Puppet Stayman is used to find out if a 2NT opener has a 5 card major.
+Normal Puppet Stayman is used to find out if a 2NT opener has a 5 card major.
 
-2NT - 3&#x2663; ( asks for a 5 card major and is game forcing 6+pts  )
+2NT - 3&#x2663; ( asks for a 5 card major and is game forcing 6+pts  )<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+3&#x2665; / 3&#x2660; will show 5 cards major in the bid suit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+3&#x2666; shows an undisclosed 4 card major<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+3NT shows no 5 or 4 card major.<br>
 
-  3&#x2665; / 3&#x2660; will show 5 cards major in the bid suit
-  3&#x2666; shows an undisclosed 4 card major
-  3NT shows no 5 or 4 card major.
-
-After a 3&#x2666; response,
-                     With one 4 card major, responder will bid the other major at the 3 level.
-                     With both 4 card majors, responder will bid 4&#x2666;.
-                     Without a 4 card major, responder bids 3NT.
-
+After a 3&#x2666; response,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+With one 4 card major, responder will bid the other major at the 3 level.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+With both 4 card majors, responder will bid 4&#x2666;.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Without a 4 card major, responder bids 3NT.<br>
 
 
-In order to find 5/4 major suit fits, we have added the following agreements:
+In order to find 5/4 major suit fits, we have added the following agreements:<br>
 
 #### To show 5 spades and 4 hearts
-2NT - 3&#x2660; ( 5 &#x2660; and 4&#x2665; )
-and the responses
+2NT - 3&#x2660; ( 5 &#x2660; and 4&#x2665; )<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+3NT = to play.  Opener does not like the majors.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+4&#x2663;  =  super accept in hearts.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+4&#x2666;  =  super accept in spades.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+4&#x2665;  = to play.  Opener has 4 hearts<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+4&#x2660;  = to play.   Opener has 3/4 spades<br>
 
-3NT = to play.  Opener does not like the majors.
-4&#x2663;  =  super accept in hearts.
-4&#x2666;  =  super accept in spades.
-4&#x2665;  = to play.  Opener has 4 hearts
-4&#x2660;  = to play.   Opener has 3/4 spades
+After a super accept, the responder will retransfer to the trump suit and can then use 4NT as normal 1430 or 5&#x2663;/&#x2666; as exclusion if void.<br>
+<br>
+for example<br>
+2NT  -  3&#x2660;<br>
+4&#x2663;  -  4&#x2666;<br>
+4&#x2665;  -  5&#x2663;<br>
 
-After a super accept, the responder will re transfer to the trump suit and can then use 4NT as normal 1430 or 5&#x2663;/&#x2666; as exclusion if void.
-
-for example
-2NT  -  3&#x2660;
-4&#x2663;  -  4&#x2666;
-4&#x2665;  -  5&#x2663;
-
-4&#x2663; was a super accept for hearts as trump
-4&#x2666; was a retransfer
-4&#x2665; was setting the trump suit
-5&#x2663; was exclusion blackwood with a void in clubs
+4&#x2663; was a super accept for hearts as trump<br>
+4&#x2666; was a retransfer<br>
+4&#x2665; was setting the trump suit<br>
+5&#x2663; was exclusion blackwood with a void in clubs<br>
 
 
 #### To show 5 hearts and 4 spades
 
 You transfer to hearts and bid 3 spades.  This is sorta like Smolen over 2NT.
 
-2NT - 3&#x2666;  ( xfer to hearts )
-3&#x2665;  -  3&#x2660;   ( 5 hearts and 4 spades game forcing+ )
-opener then can choose between 3NT, 4&#x2665; and 4&#x2660;.  Responder will still be able to look for slam once the flavor of the game is established.
+2NT - 3&#x2666;  ( xfer to hearts )<br>
+3&#x2665;  -  3&#x2660;   ( 5 hearts and 4 spades game forcing+ )<br>
+opener then can choose between 3NT, 4&#x2665; and 4&#x2660;. <br> Responder will still be able to look for slam once the flavor of the game is established.
 
 All of the normal slam conventions are still available.
-over 3NT, 4 Clubs is regular gerber
-over 4&#x2665; or 4&#x2660;, 1430 is used ( or exclusion if responder has a void )
+over 3NT, 4 Clubs is regular gerber<br>
+over 4&#x2665; or 4&#x2660;, 1430 is used ( or exclusion if responder has a void )<br>
 
 #### Any Problems???
 So what are you giving up using these bids?
@@ -192,7 +199,7 @@ ___
 # Houston, we have a Problem
 #### *or, how to stay out of 3 NT with 5 quick losers*
 
-Finding the thin games is one way to get a swing in a team game.  Another way is stay out of the game which does NOT make.  
+Finding the thin games is one way to get a swing in a team game.  Another way is stay out of the game which does **NOT** make.  
 
 With 10+ points and no 4 card major, there are many times where bidding will go 1NT - 3NT and the defense will run off 5 heart winners.  The points for game are there and everyone is bidding it and everyone is down one.  
 
@@ -202,25 +209,25 @@ The bidding will utilize 4 suit transfers with super accepts as the "gap" bid.  
 
 Here is an example hand with 10 points opposite a 1NT ( 15 - 17 ) opener.  Notice how all these hands have a flaw that makes No Trunp undesirable.
 
-Qxx
-x
-KQxx
-Kxxxx
+Qxx<br>
+x<br>
+KQxx<br>
+Kxxxx<br>
 
-1NT - 2&#x2660; (!1)
+1NT - 2&#x2660; (!1) <br>
 3&#x2663;  - 3&#x2665; (!2)
 
-1 = transfer to clubs
+1 = transfer to clubs<br>
 2 = exceptionally bad hearts
 
 By bidding after the transfer to clubs you have shown game values ( 10+ points ).  This is not a game forcing auction due to the shape problems and potential misfits.   You are not promising 6+ clubs, just 9+ cards in the minors and clubs of an equal or longer length than diamonds.  If the 3NT game everyone else is in doesn't make, a partial will be a great score.
 
 Responses to the 3&#x2665; problem bid  include:
 
-3NT =  Don't worry about hearts, I got them covered.
-3&#x2660;   =   I have a 5 card spade suit.
-4&#x2663;   =   I like clubs but don't have a super accept hand.
-4&#x2666;   =  I have 4 diamonds.
+3NT =  Don't worry about hearts, I got them covered.<br>
+3&#x2660;   =   I have a 5 card spade suit.<br>
+4&#x2663;   =   I like clubs but don't have a super accept hand.<br>
+4&#x2666;   =  I have 4 diamonds.<br>
 
 ##### *"Bid what you have"*
 
@@ -228,16 +235,16 @@ The key to responding to the problem bid is to bid your shape.  This will let pa
 
 Bidding 3&#x2665; or 3&#x2660; after transfering to a minor suit shows game going hands with the bid suit being a problem suit for No Trump.  What if both majors are potential problems?
 
-xxx
-x
-KQxxx
-KQxx
+xxx<br>
+x<br>
+KQxxx<br>
+KQxx<br>
 
-1NT - 2NT(!1)
-3&#x2666; - 3NT(!2)
+1NT - 2NT(!1)<br>
+3&#x2666; - 3NT(!2)<br>
 
-1 = transfer to Diamonds
-2 = problems in both majors.
+1 = transfer to Diamonds<br>
+2 = problems in both majors.<br>
 
 Simple.  Bidding 3NT will show problems in both major suits, but 10+ points and 9+ cards in the minors.
 
@@ -245,25 +252,25 @@ Simple.  Bidding 3NT will show problems in both major suits, but 10+ points and 
 #### Using problem bids to find minor suit slams
 In the previous hands, problem bids were used to stay out of 3NT games that will not make.  What if responder has a big hand with a that is just short of the slam zone ( 14+ pts )?   Here we can use the problem bids to show a potential problem, but we can make an extra bid to show the extra values.  This can be useful after a super-accept to find a thin slam.
 
-A
-xxx
-KQxxx
-KQxx
+A<br>
+xxx<br>
+KQxxx<br>
+KQxx<br>
 
-1NT - 2NT (!1)
-3&#x2663;(!2) - 3&#x2665;(!3)
-3NT(4)  -  4&#x2666;(5)
+1NT - 2NT (!1)<br>
+3&#x2663;(!2) - 3&#x2665;(!3)<br>
+3NT(4)  -  4&#x2666;(5)<br>
 
-1 = transfer to diamonds
-2 = super accept of diamond transfer
-3 = problem with hearts 10+ points
-4 = heart stopper
+1 = transfer to diamonds<br>
+2 = super accept of diamond transfer<br>
+3 = problem with hearts 10+ points<br>
+4 = heart stopper<br>
 5 = 14+ points, how about a diamond slam ( any other bid over 3NT would say the same thing and could be used as a retransfer to diamonds.  Is 4&#x2663; here keycard gerber or a retransfer ??)
 
 Using keycard gerber in the minors after a super accept:
 
-1NT - 2NT
-3&#x2663; - 4&#x2663; = keycard gerber for diamonds
+1NT - 2NT<br>
+3&#x2663; - 4&#x2663; = keycard gerber for diamonds <br>
 
 
 
@@ -272,56 +279,57 @@ After major suit investigations over a 1NT opener ( Stayman or Jacoby ), there c
 
 The key is that the new suit bid is forcing to game and shows a distributional hand ( at least 5-4 ) with a problem suit.  This can be used over either Stayman or Jacoby.   Once again, the theme is to "bid what you got".  Show your shape by bidding length not shortness.  Use the information that partner is giving with the bids they make ( or bids the DON'T make ) to visualize their shape and points.
 
-1NT  -  2&#x2663;
-2&#x2665;  -  3&#x2663;
+1NT  -  2&#x2663;<br>
+2&#x2665;  -  3&#x2663;<br>
 
 With this bidding responder has shown their distribution and the fact that they have game forcing values.
 Responder has 4 spades and 5 clubs and 10+ points.  
-How do we know this?
-By using 2&#x2663; ( Stayman ) to ask for a 4 card major, responder is showing a 4 card major.    By not raising hearts, that suit must be spades
-( In 4 way transfers 2&#x2663; does not promise a 4 card major, however without a 4 card major responder would have bid 2NT over the 2&#x2665; or would have transfered to a minor suit and not used stayman )
+*How do we know this?*<br>
+By using 2&#x2663; ( Stayman ) to ask for a 4 card major, responder is showing a 4 card major.    By not raising hearts, that suit must be spades<br>
+( In 4 way transfers 2&#x2663; does not promise a 4 card major, however without a 4 card major responder would have bid 2NT over the 2&#x2665; or would have transfered to a minor suit and not used stayman )<br>
 With the 3&#x2663; bid, responder is showing 5+ clubs and 10+ points by making a game forcing bid.
 
 Here you have shown 9+ cards of you hand and bidding is still at the 3 level.  This gives the 1NT opener information to help determine the strain of the contract.
 
 Over a Jacoby transfer, these bids will show a 5 card major suit ( exactly since you did not use Texas )  and a 4+ card minor suit.  With only 4 cards in the minor suit, then the hand should have a singleton.
 
-1NT  - 2&#x2665;
-2&#x2660;  -  3&#x2666;
+1NT  - 2&#x2665;<br>
+2&#x2660;  -  3&#x2666;<br>
 
 This shows 5 spades, 4+ diamonds and 10+ points.
 
 To continue this auction and illustrate the "bid what you got" style:
 
-1NT -  2&#x2665;
-2&#x2660;  -  3&#x2666;
-3&#x2660; (1)  -  4&#x2666; (2)
+1NT -  2&#x2665;<br>
+2&#x2660;  -  3&#x2666;<br>
+3&#x2660; (1)  -  4&#x2666; (2)<br>
 
-1 = 3 spades and 15 - 16 pts ( if you play 2NT as a super accept of spades with 3 card support and 17 points )
+1 = 3 spades and 15 - 16 pts ( if you play 2NT as a super accept of spades with 3 card support and 17 points )<br>
 2 = 5 diamonds
 
-Other continuations instead of 4&#x2666; show shape also:
-3NT = 2 clubs and 2 hearts
-4&#x2663; = 3 clubs and a singleton heart
-4&#x2665; = 3 hearts and a singleton club
+Other continuations instead of 4&#x2666; show shape also:<br>
+3NT = 2 clubs and 2 hearts<br>
+4&#x2663; = 3 clubs and a singleton heart<br>
+4&#x2665; = 3 hearts and a singleton club<br>
 
-How do you know this?  This is by observing what partner did NOT bid.
-With 5 spades, 4 diamonds and 4 clubs partner would have bid clubs instead of diamonds.
-With 5 spades, 4 hearts and 4 diamonds partner would have used Stayman and Smolen to show 5-4 in the majors.
+*How do we know this?*<br>
+This is by observing what partner did NOT bid.<be>
+With 5 spades, 4 diamonds and 4 clubs partner would have bid clubs instead of diamonds.<br>
+With 5 spades, 4 hearts and 4 diamonds partner would have used Stayman and Smolen to show 5-4 in the majors.<br>
 
-1NT - 2&#x2665;
-2&#x2660;  -  3&#x2666;
-4&#x2666;(1)  - 4&#x2665;(2)
+1NT - 2&#x2665;<br>
+2&#x2660;  -  3&#x2666;<br>
+4&#x2666;(1)  - 4&#x2665;(2)<br>
 
-1 = like diamonds, don't like spades ( only 2 ) , don't like No Trump with your distribution
-2 =  3 hearts  ( 5 spades, 3 hearts, 4 diamonds and 1 club )
+1 = like diamonds, don't like spades ( only 2 ) , don't like No Trump with your distribution<br>
+2 =  3 hearts  ( 5 spades, 3 hearts, 4 diamonds and 1 club )<br>
 
 You can also show your shape after a 2/1 bid:
 
-( 5 spades )                     1&#x2660;  -  2&#x2663;   ( 5 clubs, game forcing )
-( 4 diamonds )                2&#x2666;  -  2&#x2665;   ( 4 hearts, less than 4 diamonds )
-( 6 spades )                     2&#x2660;  -  3&#x2666;   ( 3 Diamonds )
-( 3 hearts, no clubs )       3&#x2665;  
+( 5 spades )                     1&#x2660;  -  2&#x2663;   ( 5 clubs, game forcing )<br>
+( 4 diamonds )                2&#x2666;  -  2&#x2665;   ( 4 hearts, less than 4 diamonds )<br>
+( 6 spades )                     2&#x2660;  -  3&#x2666;   ( 3 Diamonds )<br>
+( 3 hearts, no clubs )       3&#x2665;  <br>
 
 Now opener's shape has been shown completely ( 6=3=4=0 ) and so has responder's ( 1=4=3=5 ), and the wonderful choice can be made as to which 7 card suit to choose for trump ( at least you found out before dummy went down! ).
 
@@ -339,7 +347,7 @@ In general, a forcing pass shows a lack of quick losers in the opponents suit at
 
 1&#x2660; - P - 2&#x2663; - 2&#x2666; <br>
 P   - P - 2&#x2660;  -P <br>
-4&#x2660; - 5&#x2666; - ?
+4&#x2660; - 5&#x2666; - ?<br>
 
 A Pass at this point would show less than 2 quick losers in Diamonds.  A double would show at least 2 quick losers in their bid suit.  
 
