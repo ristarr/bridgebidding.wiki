@@ -34,5 +34,5 @@ Inverted minor raises<br>
 New Minor Forcing / 1NT response<br>
 Will bypass diamonds to show 4 card major<br>
 Minorwood<br>
-1&#x2663; - 2&#x2663;<br>
-4&#x2663; = 1430 for clubs
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1&#x2663; - 2&#x2663;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&#x2663; = 1430 for clubs
