@@ -3,7 +3,7 @@ Welcome to the bridgebidding wiki!
 These are some agreements we started using after working with Jonathon Slaney prior to the GNTs at the Nationals. our standard system was 2/1 with lots of bells and whistles. We didn't use Losing Trick Count as the basis for our bidding, but would let it enhance our agreements in situations.
 
 [[Strong 2 Diamonds|strong2d]]<br>
-[[PuppetStayman++|puppet]]<br>
+[[Puppet Stayman++|puppet]]<br>
 [[Staying out of bad 3NTs|bad3nt]]<br>
 [[Forcing Pass|forcingpass]]<br>
 [[Minor Suit Openings|minorsuit]]<br>
